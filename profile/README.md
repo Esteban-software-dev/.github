@@ -8,7 +8,7 @@ Most repositories here reflect **real-world implementations**, experiments, and 
 
 ---
 
-## 👨‍💻 About
+## About
 
 I'm **Luis Esteban Lopez Rios**, a Software Engineer from Mexico with hands-on experience building, maintaining, and scaling **mobile and web applications**.
 
@@ -23,7 +23,7 @@ This organization represents my **ongoing technical growth** and serves as a cen
 
 ---
 
-## 🚀 Main Focus Areas
+## Main Focus Areas
 
 - **React Native** (Mobile apps for Android & iOS)
 - **TypeScript & JavaScript**
@@ -34,7 +34,7 @@ This organization represents my **ongoing technical growth** and serves as a cen
 
 ---
 
-## 🧠 Tech Stack
+## Tech Stack
 
 ### Mobile & Frontend
 - React Native
@@ -63,13 +63,13 @@ This organization represents my **ongoing technical growth** and serves as a cen
 
 ---
 
-## 📂 What You’ll Find Here
+## What You’ll Find Here
 
-- 📱 Mobile apps (React Native)
-- 🧩 Feature-based architectures
-- 🔌 API integrations (payments, auth, data sync)
-- ⚙️ Experiments, PoCs, and utilities
-- 🧪 Projects focused on performance, animations, and UX
+- Mobile apps (React Native)
+- Feature-based architectures
+- API integrations (payments, auth, data sync)
+- Experiments, PoCs, and utilities
+- Projects focused on performance, animations, and UX
 
 Each repository aims to be:
 - Well-structured
@@ -78,7 +78,7 @@ Each repository aims to be:
 
 ---
 
-## 🌍 Availability
+## Availability
 
 Open to:
 - Remote opportunities
@@ -88,18 +88,17 @@ Open to:
 
 ---
 
-## 🔗 Links
+## Links
 
 - **Personal GitHub:** https://github.com/Esteban2002Dev  
 - **LinkedIn:** https://www.linkedin.com/in/estebandev2002  
-- **Portfolio / Projects:** (selected repos inside this organization)
 
 ---
 
-## 📫 Contact
+## Contact
 
 For professional inquiries:
-📧 **esteban.software.dev@gmail.com**
+**esteban.software.dev@gmail.com**
 
 ---
 
